@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AG Expresso Petrallas - Transporte de Cargas</title>
+<link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Barlow Condensed', sans-serif;
+        }
+        .navbar-scroll {
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+        .service-card.active {
+            background-color: #f8fafc;
+        }
+        p {
+            text-align: justify;
+        }
+</style>
+</head>
+<body class="bg-[#E5E5E5]">
+    <!-- Navbar -->
+    <nav id="navbar" class="relative w-full z-50 transition-all duration-300 bg-white">
+<div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <img src="https://i.postimg.cc/mg7cwfpF/Logotipo-Expresso-Petrallas.png" alt="AG Expresso Petrallas" class="h-20 w-auto max-w-[160px] md:max-w-[140px]">
+</div>
+<!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8">
+                    <a href="#inicio" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium">Início</a>
+                    <a href="#sobre" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium">Sobre Nós</a>
+                    <a href="#servicos" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium">Serviços</a>
+                    <a href="#operacao" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium">Operação</a>
+                    <a href="#galeria" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium">Galeria</a>
+                    <a href="#ag-em-acao" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium">AG em Ação</a>
+                    <a href="#depoimentos" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium">Depoimentos</a>
+<a href="#contato" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium">Contato</a>
+</div>
+
+                <!-- Mobile Menu Button -->
+<button id="mobile-menu-button" class="lg:hidden text-[#003366]">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="lg:hidden hidden bg-white shadow-lg">
+            <div class="container mx-auto px-4 py-6">
+                <div class="flex flex-col space-y-4">
+                    <a href="#inicio" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium text-center py-2">Início</a>
+                    <a href="#sobre" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium text-center py-2">Sobre Nós</a>
+                    <a href="#servicos" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium text-center py-2">Serviços</a>
+                    <a href="#operacao" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium text-center py-2">Operação</a>
+                    <a href="#galeria" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium text-center py-2">Galeria</a>
+                    <a href="#ag-em-acao" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium text-center py-2">AG em Ação</a>
+                    <a href="#depoimentos" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium text-center py-2">Depoimentos</a>
+<a href="#contato" class="text-[#003366] hover:text-[#E30613] transition-colors duration-300 font-medium text-center py-2">Contato</a>
+</div>
+            </div>
+        </div>
+</nav>
+    <!-- Hero Section -->
+    <section id="inicio" class="relative h-[65vh] flex items-center justify-center bg-cover bg-center bg-no-repeat" style="background-image: url('https://img.freepik.com/fotos-premium/a-bandeira-do-brasil-e-o-fundo-do-ceu_712373-970.jpg')">
+<div class="absolute inset-0 bg-black opacity-20"></div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <img src="https://i.postimg.cc/mg7cwfpF/Logotipo-Expresso-Petrallas.png" alt="AG Expresso Petrallas" class="mx-auto mb-6 h-32 md:h-48 w-auto">
+            <p class="text-lg md:text-xl text-white mb-8 italic text-center">
+                "Deus Abençoe o trabalho de nossas mãos!"
+            </p>
+<p class="text-base md:text-lg text-white mb-12 max-w-3xl mx-auto text-center">
+                Transporte aéreo e rodoviário de cargas com informação em tempo real e agilidade.
+            </p>
+</div>
+    </section>
+    <!-- Sobre Nós -->
+    <section id="sobre" class="py-20 bg-white">
+<div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-[#003366] mb-16">
+            Sobre Nós
+            </h2>
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <img src="https://i.postimg.cc/nLmg7NmG/Whats-App-Image-2025-09-24-at-09-02-24-1.jpg" alt="Nossa equipe" class="rounded-2xl shadow-2xl w-full mx-auto">
+</div>
+                <div class="lg:w-1/2 text-center">
+                    <h3 class="text-2xl md:text-3xl font-bold text-[#003366] mb-6 text-center">
+                        Nossa História e Missão
+                    </h3>
+                    <p class="text-gray-700 text-lg leading-relaxed mb-6 text-center">
+                        A AG Expresso Petrallas, sediada em Campo Grande – MS, atua com transporte de cargas aéreas e rodoviárias, atendendo transportadores e operadores logísticos de todo o Brasil. Somos Base DFL, realizando transferências de cargas de Campo Grande para quase todo o país.
+                    </p>
+                    <p class="text-gray-700 text-lg leading-relaxed mb-6 text-center">
+                        Nosso foco é informação em tempo real e agilidade em cada etapa, com transparência e honestidade como princípios de relacionamento. Priorizamos comunicação clara e prazos combinados, sempre alinhados às necessidades do parceiro transportador.
+                    </p>
+<div class="bg-[#E5E5E5] p-6 rounded-xl mx-auto">
+                        <p class="text-[#003366] font-semibold text-lg text-center">
+                            Diferenciais-chave: Informação em tempo real e agilidade.
+                        </p>
+</div>
+                </div>
+            </div>
+</div>
+    </section>
+    <!-- Serviços -->
+    <section id="servicos" class="py-20 bg-[#E5E5E5]">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-[#003366] mb-16">
+                Nossos Serviços
+            </h2>
+            <!-- Serviços Principais -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mb-16">
+                <!-- Card 1 -->
+                <div class="service-card bg-white rounded-2xl shadow-xl p-8 transition-all duration-300 hover:shadow-2xl text-center">
+                    <h3 class="text-xl font-bold text-[#003366] mb-4 text-center">
+                        Transporte Rodoviário
+                    </h3>
+                    <p class="text-gray-600 mb-6 text-center">
+                        Conectamos todo o Brasil com eficiência e rastreamento em tempo real. Transferências rápidas e seguras da sua origem até o destino final.
+                    </p>
+<a href="https://wa.me/5567992611868?text=Olá! Gostaria de saber mais sobre o Transporte Rodoviário" target="_blank" class="text-[#003366] font-semibold hover:text-[#002244] transition-colors duration-300 flex items-center gap-2 justify-center">
+<span>Saiba Mais</span>
+                        <i data-feather="chevron-down" class="w-4 h-4"></i>
+                    </a>
+<div id="service-details-1" class="hidden mt-6">
+                        <div class="border-t border-gray-200 pt-6">
+                            <p class="text-gray-700 leading-relaxed mb-4 text-center">
+                                O Transporte Rodoviário da AG Expresso Petrallas é orientado à agilidade e informação em tempo real, pensado para transportadores e operadores logísticos que precisam de uma transferência eficiente entre origens, nossa base em Campo Grande–MS e destinos em quase todo o Brasil.
+                            </p>
+                            <p class="text-gray-700 leading-relaxed mb-4 text-center">
+                                Trabalhamos com janela combinada para coleta/entrega, checkpoints claros de status (recebimento, conferência, preparação, saída, chegada à base, transferência e conclusão) e comunicação ativa via canais diretos (WhatsApp e Instagram).
+                            </p>
+                            <p class="text-gray-700 leading-relaxed mb-4 text-center">
+                                Atuamos com cargas fracionadas ou dedicadas, organizadas para minimizar manuseio e tempo de pátio. Priorizamos documentação conforme orientação do transportador/embarcador e mantemos a operação alinhada a cada demanda.
+                            </p>
+                            <p class="text-gray-700 leading-relaxed text-center">
+                                Nosso objetivo é ser a base de transferência confiável: você despacha, nós transferimos com velocidade, evitando ruídos e reduzindo paradas desnecessárias. O resultado é previsibilidade e fluidez em sua malha, com atualizações em tempo real e respostas rápidas quando houver ajustes de rota ou janela.
+                            </p>
+</div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card bg-white rounded-2xl shadow-xl p-8 transition-all duration-300 hover:shadow-2xl text-center">
+                    <h3 class="text-xl font-bold text-[#003366] mb-4 text-center">
+                        Transporte Aéreo
+                    </h3>
+                    <p class="text-gray-600 mb-6 text-center">
+                        Agilidade máxima para suas entregas urgentes. Solução ideal para cargas que precisam chegar rápido com total segurança e acompanhamento.
+                    </p>
+<a href="https://wa.me/5567992611868?text=Olá! Gostaria de saber mais sobre o Transporte Aéreo" target="_blank" class="text-[#003366] font-semibold hover:text-[#002244] transition-colors duration-300 flex items-center gap-2 justify-center">
+<span>Saiba Mais</span>
+                        <i data-feather="chevron-down" class="w-4 h-4"></i>
+                    </a>
+<div id="service-details-2" class="hidden mt-6">
+                        <div class="border-t border-gray-200 pt-6">
+                            <p class="text-gray-700 leading-relaxed mb-4 text-center">
+                                O Transporte Aéreo é a solução para urgência e prazo crítico. A AG Expresso Petrallas coordena a transferência até o modal aéreo e o retorno do status ao parceiro, sempre com informação em tempo real.
+                            </p>
+                            <p class="text-gray-700 leading-relaxed mb-4 text-center">
+                                A proposta é simples: o transportador define a necessidade, e nós conduzimos a transferência com prioridade, respeitando as regras operacionais dos terminais e a disponibilidade de malha aérea. Mantemos comunicação contínua, combinando janelas e prazos realistas e cuidando para que cada checkpoint (recebimento, preparação, expedição ao modal aéreo, transferência e confirmação) seja reportado rapidamente.
+                            </p>
+                            <p class="text-gray-700 leading-relaxed text-center">
+                                Para o parceiro, isso significa menos incerteza e mais velocidade no fluxo de ponta a ponta. Priorizamos clareza, honestidade e agilidade, reduzindo o tempo ocioso de carga parada e aumentando a eficiência operacional de quem confia a nós a etapa de transferência.
+                            </p>
+</div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card bg-white rounded-2xl shadow-xl p-8 transition-all duration-300 hover:shadow-2xl text-center">
+                    <h3 class="text-xl font-bold text-[#003366] mb-4 text-center">
+                        Logística Dedicada
+                    </h3>
+                    <p class="text-gray-600 mb-6 text-center">
+                        Soluções personalizadas para sua operação. Rotas exclusivas, horários flexíveis e atendimento especial para otimizar sua cadeia logística.
+                    </p>
+<a href="https://wa.me/5567992611868?text=Olá! Gostaria de saber mais sobre a Logística Dedicada" target="_blank" class="text-[#003366] font-semibold hover:text-[#002244] transition-colors duration-300 flex items-center gap-2 justify-center">
+<span>Saiba Mais</span>
+                        <i data-feather="chevron-down" class="w-4 h-4"></i>
+                    </a>
+<div id="service-details-3" class="hidden mt-6">
+                        <div class="border-t border-gray-200 pt-6">
+                            <p class="text-gray-700 leading-relaxed mb-4 text-center">
+                                Para transportadores e operadores que precisam de rotina estável, criamos operações dedicadas com rotas fixas, ponto focal único e processos combinados (coleta, conferência, transferência e entrega, conforme a necessidade).
+                            </p>
+                            <p class="text-gray-700 leading-relaxed mb-4 text-center">
+                                O desenho da operação inclui janelas recorrentes, planejamento de capacidade por dia/semana, e acordos de comunicação para que tudo seja previsível. Acompanhe em tempo real a evolução das transferências, receba retornos proativos quando houver ajustes e conte com um funcionamento alinhado à sua realidade.
+                            </p>
+                            <p class="text-gray-700 leading-relaxed text-center">
+                                Essa modalidade reduz fricções, diminui lead-times e garante padrão nos serviços — sem surpresas. É parceria de longo prazo baseada em transparência e honestidade.
+                            </p>
+</div>
+                    </div>
+                </div>
+            </div>
+<!-- Serviços Adicionais -->
+            <div class="max-w-6xl mx-auto">
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center hover:shadow-xl transition-all duration-300">
+                        <i data-feather="truck" class="w-8 h-8 text-[#003366] mx-auto mb-3"></i>
+                        <p class="font-semibold text-[#003366]">Entregas e Coletas</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center hover:shadow-xl transition-all duration-300">
+                        <i data-feather="package" class="w-8 h-8 text-[#003366] mx-auto mb-3"></i>
+                        <p class="font-semibold text-[#003366]">Fracionadas</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center hover:shadow-xl transition-all duration-300">
+                        <i data-feather="archive" class="w-8 h-8 text-[#003366] mx-auto mb-3"></i>
+                        <p class="font-semibold text-[#003366]">Armazenagem</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center hover:shadow-xl transition-all duration-300">
+                        <i data-feather="upload" class="w-8 h-8 text-[#003366] mx-auto mb-3"></i>
+                        <p class="font-semibold text-[#003366]">Carga e Descarga</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center hover:shadow-xl transition-all duration-300">
+                        <i data-feather="map" class="w-8 h-8 text-[#003366] mx-auto mb-3"></i>
+                        <p class="font-semibold text-[#003366]">Roteirização</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center hover:shadow-xl transition-all duration-300">
+                        <i data-feather="box" class="w-8 h-8 text-[#003366] mx-auto mb-3"></i>
+                        <p class="font-semibold text-[#003366]">Embalagem</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center hover:shadow-xl transition-all duration-300">
+                        <i data-feather="layers" class="w-8 h-8 text-[#003366] mx-auto mb-3"></i>
+                        <p class="font-semibold text-[#003366]">Paletização</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center hover:shadow-xl transition-all duration-300">
+                        <i data-feather="send" class="w-8 h-8 text-[#003366] mx-auto mb-3"></i>
+                        <p class="font-semibold text-[#003366]">Embarque Aéreo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+    <!-- Operação -->
+    <section id="operacao" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-[#003366] mb-16">
+                    Operação (Base DFL)
+                </h2>
+                <div class="bg-[#E5E5E5] rounded-2xl p-8 mb-12 text-center">
+                    <p class="text-lg text-gray-700 text-center leading-relaxed">
+                        Como Base DFL estrategicamente localizada em Campo Grande – MS, somos o elo essencial que conecta sua carga a qualquer ponto do Brasil. Transformamos complexidade em simplicidade, garantindo que cada mercadoria chegue ao destino final com <strong>velocidade impressionante</strong> e <strong>visibilidade total</strong> em tempo real. Sua logística, nossa missão!
+                    </p>
+                </div>
+<!-- Vantagens -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-gradient-to-r from-[#003366] to-[#004080] rounded-xl p-8 text-white text-center">
+                        <div class="flex items-center justify-center gap-4 mb-4">
+                            <i data-feather="message-circle" class="w-12 h-12"></i>
+                            <h4 class="font-bold text-xl">Comunicação em Tempo Real</h4>
+                        </div>
+                        <p class="text-gray-200 text-center">Mantenha-se atualizado sobre cada etapa da sua carga com informação instantânea e transparente.</p>
+</div>
+                    <div class="bg-gradient-to-r from-[#003366] to-[#004080] rounded-xl p-8 text-white text-center">
+                        <div class="flex items-center justify-center gap-4 mb-4">
+                            <i data-feather="trending-up" class="w-12 h-12"></i>
+                            <h4 class="font-bold text-xl">Previsibilidade e Redução de Gargalos</h4>
+                        </div>
+                        <p class="text-gray-200 text-center">Otimizamos processos para eliminar gargalos e garantir entregas dentro dos prazos combinados.</p>
+</div>
+</div>
+            </div>
+        </div>
+</section>
+    <!-- Galeria -->
+    <section id="galeria" class="py-20 bg-[#E5E5E5]">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-[#003366] mb-16">
+                Bastidores da AG Expresso Petrallas
+            </h2>
+<div class="max-w-4xl mx-auto">
+                <div class="relative overflow-hidden rounded-2xl shadow-2xl">
+                    <div id="carousel" class="flex transition-transform duration-500 ease-in-out">
+                        <div class="w-full flex-shrink-0">
+                            <img src="https://i.postimg.cc/nr3vCccq/Whats-App-Image-2025-10-06-at-10-30-46-2.jpg" alt="Equipe 1" class="w-full h-96 object-cover mx-auto">
+                        </div>
+                        <div class="w-full flex-shrink-0">
+                            <img src="https://i.postimg.cc/6qMdy55R/Whats-App-Image-2025-10-06-at-10-30-46-3.jpg" alt="Equipe 2" class="w-full h-96 object-cover mx-auto">
+                        </div>
+                        <div class="w-full flex-shrink-0">
+                            <img src="https://i.postimg.cc/wMqXqsHh/Whats-App-Image-2025-10-06-at-10-30-48-1.jpg" alt="Equipe 3" class="w-full h-96 object-cover mx-auto">
+                        </div>
+                        <div class="w-full flex-shrink-0">
+                            <img src="https://i.postimg.cc/Kj3CdyWw/Whats-App-Image-2025-10-16-at-08-12-45-1.jpg" alt="Equipe 4" class="w-full h-96 object-cover mx-auto">
+                        </div>
+                        <div class="w-full flex-shrink-0">
+                            <img src="https://i.postimg.cc/RhJ2jzY7/Whats-App-Image-2025-10-16-at-08-12-46-2.jpg" alt="Equipe 5" class="w-full h-96 object-cover mx-auto">
+                        </div>
+                        <div class="w-full flex-shrink-0">
+                            <img src="https://i.postimg.cc/kGRLkdHK/Whats-App-Image-2025-10-16-at-08-12-46-3.jpg" alt="Equipe 6" class="w-full h-96 object-cover mx-auto">
+                        </div>
+                        <div class="w-full flex-shrink-0">
+                            <img src="https://i.postimg.cc/x8NBWSZm/Whats-App-Image-2025-10-16-at-08-12-46-4.jpg" alt="Equipe 7" class="w-full h-96 object-cover mx-auto">
+                        </div>
+                        <div class="w-full flex-shrink-0">
+                            <img src="https://i.postimg.cc/BbPRdGzD/Whats-App-Image-2025-10-16-at-08-12-46-5.jpg" alt="Equipe 8" class="w-full h-96 object-cover mx-auto">
+                        </div>
+                    </div>
+<!-- Botões de navegação -->
+                    <button id="prevBtn" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-[#003366] bg-opacity-80 text-white p-3 rounded-full hover:bg-opacity-100 transition-all duration-300">
+                        <i data-feather="chevron-left" class="w-6 h-6"></i>
+                    </button>
+                    <button id="nextBtn" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-[#003366] bg-opacity-80 text-white p-3 rounded-full hover:bg-opacity-100 transition-all duration-300">
+                        <i data-feather="chevron-right" class="w-6 h-6"></i>
+                    </button>
+                </div>
+                <!-- Indicadores -->
+                <div class="flex justify-center mt-6 space-x-2">
+                    <button class="carousel-dot w-3 h-3 rounded-full bg-[#003366] transition-all duration-300" data-slide="0"></button>
+                    <button class="carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-slide="1"></button>
+                    <button class="carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-slide="2"></button>
+                    <button class="carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-slide="3"></button>
+                    <button class="carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-slide="4"></button>
+                    <button class="carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-slide="5"></button>
+                    <button class="carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-slide="6"></button>
+                    <button class="carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-slide="7"></button>
+                </div>
+</div>
+        </div>
+</section>
+<!-- AG em Ação -->
+    <section id="ag-em-acao" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-[#003366] mb-16">
+                AG em Ação
+            </h2>
+            <div class="max-w-6xl mx-auto">
+                <div class="relative overflow-hidden rounded-2xl shadow-2xl bg-black">
+                    <div id="video-carousel" class="flex transition-transform duration-500 ease-in-out">
+                        <!-- Vídeos -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="relative" style="padding-bottom: 56.25%;">
+                                <iframe src="https://www.youtube.com/embed/8Y1Ev7HP6w0" 
+                                        class="absolute top-0 left-0 w-full h-full rounded-2xl" 
+                                        frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                        allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+                        <div class="w-full flex-shrink-0">
+                            <div class="relative" style="padding-bottom: 56.25%;">
+                                <iframe src="https://www.youtube.com/embed/R686hnP69Ww" 
+                                        class="absolute top-0 left-0 w-full h-full rounded-2xl" 
+                                        frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                        allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+                        <div class="w-full flex-shrink-0">
+                            <div class="relative" style="padding-bottom: 56.25%;">
+                                <iframe src="https://www.youtube.com/embed/WbTU2WAUxOs" 
+                                        class="absolute top-0 left-0 w-full h-full rounded-2xl" 
+                                        frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                        allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+                        <div class="w-full flex-shrink-0">
+                            <div class="relative" style="padding-bottom: 56.25%;">
+                                <iframe src="https://www.youtube.com/embed/D40I2z_dlKc" 
+                                        class="absolute top-0 left-0 w-full h-full rounded-2xl" 
+                                        frameborder="0" 
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                        allowfullscreen>
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+<!-- Botões de navegação -->
+                    <button id="video-prev-btn" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-[#003366] bg-opacity-80 text-white p-3 rounded-full hover:bg-opacity-100 transition-all duration-300 z-10">
+                        <i data-feather="chevron-left" class="w-6 h-6"></i>
+                    </button>
+                    <button id="video-next-btn" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-[#003366] bg-opacity-80 text-white p-3 rounded-full hover:bg-opacity-100 transition-all duration-300 z-10">
+                        <i data-feather="chevron-right" class="w-6 h-6"></i>
+                    </button>
+                </div>
+                    <!-- Indicadores -->
+                <div class="flex justify-center mt-6 space-x-2 flex-wrap">
+                    <button class="video-carousel-dot w-3 h-3 rounded-full bg-[#003366] transition-all duration-300" data-video-slide="0"></button>
+                    <button class="video-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-video-slide="1"></button>
+                    <button class="video-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-video-slide="2"></button>
+                    <button class="video-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-video-slide="3"></button>
+                </div>
+</div>
+        </div>
+</section>
+<!-- Depoimentos -->
+    <section id="depoimentos" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-[#003366] mb-16">
+                O Que Nossos Clientes Dizem
+            </h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="relative overflow-hidden rounded-2xl shadow-2xl">
+                    <div id="testimonials-carousel" class="flex transition-transform duration-500 ease-in-out">
+                        <!-- Depoimento 1 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-[#E5E5E5] rounded-2xl p-8 shadow-xl text-center">
+                                <div class="flex justify-center mb-4">
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                </div>
+                                <p class="text-gray-700 mb-6 italic text-lg text-center">
+                                    "Excelente serviço! A agilidade e informação em tempo real fizeram toda a diferença em nossa operação."
+                                </p>
+<div class="flex items-center justify-center gap-4">
+                                    <img src="https://static.photos/people/64x64/1" alt="Cliente 1" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-semibold text-[#003366]">João Silva</h4>
+                                        <p class="text-sm text-gray-600">Transportadora XYZ</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Depoimento 2 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-[#E5E5E5] rounded-2xl p-8 shadow-xl text-center">
+                                <div class="flex justify-center mb-4">
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                </div>
+                                <p class="text-gray-700 mb-6 italic text-lg text-center">
+                                    "Parceria confiável e transparente. Sempre cumpriram os prazos combinados com muita profissionalismo."
+                                </p>
+<div class="flex items-center justify-center gap-4">
+                                    <img src="https://static.photos/people/64x64/2" alt="Cliente 2" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-semibold text-[#003366]">Maria Santos</h4>
+                                        <p class="text-sm text-gray-600">Logística Rápida</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Depoimento 3 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-[#E5E5E5] rounded-2xl p-8 shadow-xl text-center">
+                                <div class="flex justify-center mb-4">
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                </div>
+                                <p class="text-gray-700 mb-6 italic text-lg text-center">
+                                    "A melhor opção para transferências em Campo Grande. Comunicação excelente e operação impecável."
+                                </p>
+<div class="flex items-center justify-center gap-4">
+                                    <img src="https://static.photos/people/64x64/3" alt="Cliente 3" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-semibold text-[#003366]">Carlos Oliveira</h4>
+                                        <p class="text-sm text-gray-600">Express Transportes</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Depoimento 4 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-[#E5E5E5] rounded-2xl p-8 shadow-xl text-center">
+                                <div class="flex justify-center mb-4">
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                </div>
+                                <p class="text-gray-700 mb-6 italic text-lg text-center">
+                                    "Atendimento excepcional e pontualidade impecável. Recomendo sem hesitação!"
+                                </p>
+<div class="flex items-center justify-center gap-4">
+                                    <img src="https://static.photos/people/64x64/4" alt="Cliente 4" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-semibold text-[#003366]">Ana Costa</h4>
+                                        <p class="text-sm text-gray-600">Rapid Log</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Depoimento 5 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-[#E5E5E5] rounded-2xl p-8 shadow-xl text-center">
+                                <div class="flex justify-center mb-4">
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                </div>
+                                <p class="text-gray-700 mb-6 italic text-lg text-center">
+                                    "O rastreamento em tempo real é um diferencial incrível. Sabemos exatamente onde está nossa carga."
+                                </p>
+<div class="flex items-center justify-center gap-4">
+                                    <img src="https://static.photos/people/64x64/5" alt="Cliente 5" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-semibold text-[#003366]">Pedro Martins</h4>
+                                        <p class="text-sm text-gray-600">Transporte Sul</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Depoimento 6 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-[#E5E5E5] rounded-2xl p-8 shadow-xl text-center">
+                                <div class="flex justify-center mb-4">
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                </div>
+                                <p class="text-gray-700 mb-6 italic text-lg text-center">
+                                    "Equipe super preparada e comprometida. Sempre resolvem qualquer questão com rapidez."
+                                </p>
+<div class="flex items-center justify-center gap-4">
+                                    <img src="https://static.photos/people/64x64/6" alt="Cliente 6" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-semibold text-[#003366]">Luciana Ferreira</h4>
+                                        <p class="text-sm text-gray-600">Fast Cargo</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Depoimento 7 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-[#E5E5E5] rounded-2xl p-8 shadow-xl text-center">
+                                <div class="flex justify-center mb-4">
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                </div>
+                                <p class="text-gray-700 mb-6 italic text-lg text-center">
+                                    "A melhor parceria logística que já fizemos. Agilidade e confiança em cada entrega."
+                                </p>
+<div class="flex items-center justify-center gap-4">
+                                    <img src="https://static.photos/people/64x64/7" alt="Cliente 7" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-semibold text-[#003366]">Roberto Almeida</h4>
+                                        <p class="text-sm text-gray-600">Logística Center</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Depoimento 8 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-[#E5E5E5] rounded-2xl p-8 shadow-xl text-center">
+                                <div class="flex justify-center mb-4">
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                </div>
+                                <p class="text-gray-700 mb-6 italic text-lg text-center">
+                                    "Profissionalismo e eficiência definem esta empresa. Ótimos resultados em nossas operações."
+                                </p>
+<div class="flex items-center justify-center gap-4">
+                                    <img src="https://static.photos/people/64x64/8" alt="Cliente 8" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-semibold text-[#003366]">Fernanda Lima</h4>
+                                        <p class="text-sm text-gray-600">Transporte Express</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Depoimento 9 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-[#E5E5E5] rounded-2xl p-8 shadow-xl text-center">
+                                <div class="flex justify-center mb-4">
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                </div>
+                                <p class="text-gray-700 mb-6 italic text-lg text-center">
+                                    "Serviço de primeira linha! A comunicação constante nos dá total segurança na operação."
+                                </p>
+<div class="flex items-center justify-center gap-4">
+                                    <img src="https://static.photos/people/64x64/9" alt="Cliente 9" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-semibold text-[#003366]">Marcos Rocha</h4>
+                                        <p class="text-sm text-gray-600">Carga Rápida</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Depoimento 10 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-[#E5E5E5] rounded-2xl p-8 shadow-xl text-center">
+                                <div class="flex justify-center mb-4">
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                </div>
+                                <p class="text-gray-700 mb-6 italic text-lg text-center">
+                                    "Excelência em transporte! A AG Petrallas transformou nossa logística com agilidade e precisão."
+                                </p>
+<div class="flex items-center justify-center gap-4">
+                                    <img src="https://static.photos/people/64x64/10" alt="Cliente 10" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-semibold text-[#003366]">Tatiane Souza</h4>
+                                        <p class="text-sm text-gray-600">Super Transportes</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Depoimento 11 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-[#E5E5E5] rounded-2xl p-8 shadow-xl text-center">
+                                <div class="flex justify-center mb-4">
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                </div>
+                                <p class="text-gray-700 mb-6 italic text-lg text-center">
+                                    "Confiança e rapidez são as palavras que definem esta parceria. Resultados sempre acima das expectativas."
+                                </p>
+<div class="flex items-center justify-center gap-4">
+                                    <img src="https://static.photos/people/64x64/11" alt="Cliente 11" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-semibold text-[#003366]">Ricardo Mendes</h4>
+                                        <p class="text-sm text-gray-600">Global Log</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Depoimento 12 -->
+                        <div class="w-full flex-shrink-0">
+                            <div class="bg-[#E5E5E5] rounded-2xl p-8 shadow-xl text-center">
+                                <div class="flex justify-center mb-4">
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                    <i data-feather="star" class="w-5 h-5 text-yellow-500 fill-current"></i>
+                                </div>
+                                <p class="text-gray-700 mb-6 italic text-lg text-center">
+                                    "Operação impecável e suporte excelente. Realmente a melhor base de transferência da região."
+                                </p>
+<div class="flex items-center justify-center gap-4">
+                                    <img src="https://static.photos/people/64x64/12" alt="Cliente 12" class="w-12 h-12 rounded-full">
+                                    <div>
+                                        <h4 class="font-semibold text-[#003366]">Cristina Barros</h4>
+                                        <p class="text-sm text-gray-600">Express MS</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Botões de navegação -->
+                    <button id="testimonials-prev-btn" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-[#003366] bg-opacity-80 text-white p-3 rounded-full hover:bg-opacity-100 transition-all duration-300 z-10">
+                        <i data-feather="chevron-left" class="w-6 h-6"></i>
+                    </button>
+                    <button id="testimonials-next-btn" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-[#003366] bg-opacity-80 text-white p-3 rounded-full hover:bg-opacity-100 transition-all duration-300 z-10">
+                        <i data-feather="chevron-right" class="w-6 h-6"></i>
+                    </button>
+                </div>
+                <!-- Indicadores -->
+                <div class="flex justify-center mt-6 space-x-2 flex-wrap">
+                    <button class="testimonials-carousel-dot w-3 h-3 rounded-full bg-[#003366] transition-all duration-300" data-testimonial-slide="0"></button>
+                    <button class="testimonials-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-testimonial-slide="1"></button>
+                    <button class="testimonials-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-testimonial-slide="2"></button>
+                    <button class="testimonials-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-testimonial-slide="3"></button>
+                    <button class="testimonials-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-testimonial-slide="4"></button>
+                    <button class="testimonials-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-testimonial-slide="5"></button>
+                    <button class="testimonials-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-testimonial-slide="6"></button>
+                    <button class="testimonials-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-testimonial-slide="7"></button>
+                    <button class="testimonials-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-testimonial-slide="8"></button>
+                    <button class="testimonials-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-testimonial-slide="9"></button>
+                    <button class="testimonials-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-testimonial-slide="10"></button>
+                    <button class="testimonials-carousel-dot w-3 h-3 rounded-full bg-gray-400 transition-all duration-300" data-testimonial-slide="11"></button>
+                </div>
+            </div>
+        </div>
+</section>
+<!-- Contato -->
+    <section id="contato" class="py-20 bg-[#E5E5E5]">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-[#003366] mb-16">
+                Entre em Contato
+            </h2>
+            <div class="max-w-2xl mx-auto">
+                <div class="flex flex-col items-center justify-center space-y-8">
+                <div class="flex items-center gap-6 w-full justify-center">
+                    <i data-feather="map-pin" class="w-8 h-8 text-[#003366] flex-shrink-0"></i>
+                    <div class="text-center">
+                        <p class="font-semibold text-[#003366] text-lg">Endereço</p>
+                        <p class="text-gray-600">Campo Grande - MS</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-6 w-full justify-center">
+                    <i data-feather="phone" class="w-8 h-8 text-[#003366] flex-shrink-0"></i>
+                    <div class="text-center">
+                        <p class="font-semibold text-[#003366] text-lg">Telefone</p>
+                        <p class="text-gray-600">(67) 99261-1868</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-6 w-full justify-center">
+                    <i data-feather="message-circle" class="w-8 h-8 text-[#003366] flex-shrink-0"></i>
+                    <div class="text-center">
+                        <p class="font-semibold text-[#003366] text-lg">WhatsApp</p>
+                        <a href="https://wa.me/5567992611868" target="_blank" class="text-[#003366] hover:underline">(67) 99261-1868</a>
+                    </div>
+                </div>
+                <div class="flex items-center gap-6 w-full justify-center">
+                    <i data-feather="instagram" class="w-8 h-8 text-[#003366] flex-shrink-0"></i>
+                    <div class="text-center">
+                        <p class="font-semibold text-[#003366] text-lg">Instagram</p>
+                        <a href="https://www.instagram.com/agexpressopetrallas?igsh=MWc3aHJrcmltbXBuMw==" target="_blank" class="text-[#003366] hover:underline">@agexpressopetrallas</a>
+                    </div>
+                </div>
+</div>
+            </div>
+        </div>
+</section>
+<!-- Footer -->
+    <footer class="bg-[#003366] text-white py-12 hovered-element">
+        <div class="container mx-auto px-4">
+        <div class="text-center">
+                <img src="https://i.postimg.cc/mg7cwfpF/Logotipo-Expresso-Petrallas.png" alt="AG Expresso Petrallas" class="h-32 w-auto max-w-[180px] mx-auto mb-6">
+<p class="text-xl font-semibold mb-4 text-center">AG Expresso Petrallas</p>
+                <p class="text-gray-300 mb-6 text-center">Transporte de cargas com agilidade e informação em tempo real</p>
+                    <div class="flex justify-center gap-6 mb-8">
+                </div>
+                <nav class="mb-8">
+                    <ul class="flex justify-center flex-wrap gap-4 text-sm">
+                        <li><a href="#inicio" class="hover:text-[#003366] transition-colors duration-300">Início</a></li>
+                        <li><a href="#sobre" class="hover:text-[#003366] transition-colors duration-300">Sobre Nós</a></li>
+                        <li><a href="#servicos" class="hover:text-[#003366] transition-colors duration-300">Serviços</a></li>
+                        <li><a href="#operacao" class="hover:text-[#003366] transition-colors duration-300">Operação</a></li>
+                    <li><a href="#galeria" class="hover:text-[#003366] transition-colors duration-300">Galeria</a></li>
+                    <li><a href="#ag-em-acao" class="hover:text-[#003366] transition-colors duration-300">AG em Ação</a></li>
+                    <li><a href="#depoimentos" class="hover:text-[#003366] transition-colors duration-300">Depoimentos</a></li>
+<li><a href="#contato" class="hover:text-[#003366] transition-colors duration-300">Contato</a></li>
+</ul>
+                </nav>
+                <p class="text-gray-400 text-sm text-center">
+                    © 2024 AG Expresso Petrallas. Todos os direitos reservados.<br>
+                    "Deus Abençoe o trabalho de nossas mãos!"<br>
+                    Site desenvolvido por X7 Estratégia
+                </p>
+            </div>
+        </div>
+</footer>
+<script>
+        // Navbar scroll effect
+// Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', function() {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking on links
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+        // Initialize feather icons
+        feather.replace();
+        
+        // Toggle service details
+        document.querySelectorAll('.service-card a').forEach((link, index) => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const card = this.closest('.service-card');
+                const details = card.querySelector(`#service-details-${index+1}`);
+                const icon = this.querySelector('i');
+details.classList.toggle('hidden');
+                
+                if (details.classList.contains('hidden')) {
+                    this.querySelector('span').textContent = 'Saiba Mais';
+                    icon.setAttribute('data-feather', 'chevron-down');
+                } else {
+                    this.querySelector('span').textContent = 'Saiba Menos';
+                    icon.setAttribute('data-feather', 'chevron-up');
+                }
+                
+                feather.replace();
+            });
+        });
+        // Carousel functionality
+        const carousel = document.getElementById('carousel');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const dots = document.querySelectorAll('.carousel-dot');
+        let currentSlide = 0;
+        const totalSlides = 8;
+
+        function updateCarousel() {
+            carousel.style.transform = `translateX(-${currentSlide * 100}%)`;
+// Update dots
+            dots.forEach((dot, index) => {
+                if (index === currentSlide) {
+                    dot.classList.remove('bg-gray-400');
+                    dot.classList.add('bg-[#003366]');
+                } else {
+                    dot.classList.remove('bg-[#003366]');
+                    dot.classList.add('bg-gray-400');
+                }
+            });
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateCarousel();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateCarousel();
+        }
+
+        // Event listeners
+        nextBtn.addEventListener('click', nextSlide);
+        prevBtn.addEventListener('click', prevSlide);
+
+        // Dot navigation
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                currentSlide = index;
+                updateCarousel();
+            });
+        });
+
+        // Auto-play carousel
+        let autoPlayInterval = setInterval(nextSlide, 5000);
+
+        // Pause on hover
+        const carouselContainer = carousel.parentElement;
+
+        carouselContainer.addEventListener('mouseenter', () => {
+            clearInterval(autoPlayInterval);
+        });
+
+        carouselContainer.addEventListener('mouseleave', () => {
+            autoPlayInterval = setInterval(nextSlide, 5000);
+        });
+        // Video Carousel functionality
+        const videoCarousel = document.getElementById('video-carousel');
+        const videoPrevBtn = document.getElementById('video-prev-btn');
+        const videoNextBtn = document.getElementById('video-next-btn');
+        const videoDots = document.querySelectorAll('.video-carousel-dot');
+        let currentVideoSlide = 0;
+        const totalVideoSlides = 4;
+function updateVideoCarousel() {
+            videoCarousel.style.transform = `translateX(-${currentVideoSlide * 100}%)`;
+            
+            // Update dots
+            videoDots.forEach((dot, index) => {
+                if (index === currentVideoSlide) {
+                    dot.classList.remove('bg-gray-400');
+                    dot.classList.add('bg-[#003366]');
+                } else {
+                    dot.classList.remove('bg-[#003366]');
+                    dot.classList.add('bg-gray-400');
+                }
+            });
+        }
+
+        function nextVideoSlide() {
+            currentVideoSlide = (currentVideoSlide + 1) % totalVideoSlides;
+            updateVideoCarousel();
+        }
+
+        function prevVideoSlide() {
+            currentVideoSlide = (currentVideoSlide - 1 + totalVideoSlides) % totalVideoSlides;
+            updateVideoCarousel();
+        }
+
+        // Event listeners for video carousel
+        videoNextBtn.addEventListener('click', nextVideoSlide);
+        videoPrevBtn.addEventListener('click', prevVideoSlide);
+
+        // Dot navigation for video carousel
+        videoDots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                currentVideoSlide = index;
+                updateVideoCarousel();
+            });
+        });
+
+        // Auto-play video carousel
+        let videoAutoPlayInterval = setInterval(nextVideoSlide, 5000);
+
+        // Pause on hover for video carousel
+        const videoCarouselContainer = videoCarousel.parentElement;
+
+        videoCarouselContainer.addEventListener('mouseenter', () => {
+            clearInterval(videoAutoPlayInterval);
+        });
+
+        videoCarouselContainer.addEventListener('mouseleave', () => {
+            videoAutoPlayInterval = setInterval(nextVideoSlide, 5000);
+        });
+        // Testimonials Carousel functionality
+        const testimonialsCarousel = document.getElementById('testimonials-carousel');
+        const testimonialsPrevBtn = document.getElementById('testimonials-prev-btn');
+        const testimonialsNextBtn = document.getElementById('testimonials-next-btn');
+        const testimonialsDots = document.querySelectorAll('.testimonials-carousel-dot');
+        let currentTestimonialSlide = 0;
+        const totalTestimonialSlides = 12;
+
+        function updateTestimonialsCarousel() {
+            testimonialsCarousel.style.transform = `translateX(-${currentTestimonialSlide * 100}%)`;
+            
+            // Update dots
+            testimonialsDots.forEach((dot, index) => {
+                if (index === currentTestimonialSlide) {
+                    dot.classList.remove('bg-gray-400');
+                    dot.classList.add('bg-[#003366]');
+                } else {
+                    dot.classList.remove('bg-[#003366]');
+                    dot.classList.add('bg-gray-400');
+                }
+            });
+        }
+
+        function nextTestimonialSlide() {
+            currentTestimonialSlide = (currentTestimonialSlide + 1) % totalTestimonialSlides;
+            updateTestimonialsCarousel();
+        }
+
+        function prevTestimonialSlide() {
+            currentTestimonialSlide = (currentTestimonialSlide - 1 + totalTestimonialSlides) % totalTestimonialSlides;
+            updateTestimonialsCarousel();
+        }
+
+        // Event listeners for testimonials carousel
+        testimonialsNextBtn.addEventListener('click', nextTestimonialSlide);
+        testimonialsPrevBtn.addEventListener('click', prevTestimonialSlide);
+
+        // Dot navigation for testimonials carousel
+        testimonialsDots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                currentTestimonialSlide = index;
+                updateTestimonialsCarousel();
+            });
+        });
+
+        // Auto-play testimonials carousel
+        let testimonialsAutoPlayInterval = setInterval(nextTestimonialSlide, 5000);
+
+        // Pause on hover for testimonials carousel
+        const testimonialsCarouselContainer = testimonialsCarousel.parentElement;
+
+        testimonialsCarouselContainer.addEventListener('mouseenter', () => {
+            clearInterval(testimonialsAutoPlayInterval);
+        });
+
+        testimonialsCarouselContainer.addEventListener('mouseleave', () => {
+            testimonialsAutoPlayInterval = setInterval(nextTestimonialSlide, 5000);
+        });
+</script>
+</body>
+</html>
